@@ -18,5 +18,8 @@ getProgramFolders().forEach((folder) => {
     idlName: 'idl',
     programDir,
     binaryInstallDir,
+    rustbin: {
+      locked: true,
+    },
   });
 });
