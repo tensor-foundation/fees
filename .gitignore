@@ -10,4 +10,5 @@ dist
 .crates
 .bin
 .vscode
-.cargo
+.cargo/*
+!.cargo/config.toml
